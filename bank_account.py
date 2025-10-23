@@ -23,6 +23,9 @@ cuenta.withdraw(amount_2)
 cuenta.get_balance()
 #resultado
 print(f"El saldo después de ingresar la cantidad es de {cuenta.get_balance()} €")
+def __str__ (cuenta):
+    print(cuenta)
+
 
 
 
